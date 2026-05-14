@@ -231,6 +231,7 @@ Rug check tools, honeypot detectors, and contract auditors. Catch malicious toke
 | **TokenSniffer** | EVM | Contract Audits | 🟢 Live | [tokensniffer.com](https://tokensniffer.com) |
 | **De.Fi Scanner** | Multichain | Smart Contract Risk Scanner | 🟢 Live | [de.fi/scanner](https://de.fi/scanner) |
 | **Quick Intel** | Multichain | Contract Audits | 🟢 Live | [quickintel.io](https://app.quickintel.io) |
+| **Sharpe Rug Check** | Multichain | Token Risk Scanner, Honeypot Checks | 🟢 Live | [sharpe.ai/rug-check](https://www.sharpe.ai/rug-check) |
 | **PumpFun Token Sniffer** | Solana | Pump.fun Phishing Detection (PoC by Bitquery) | 🟢 Live | [docs.bitquery.io](https://docs.bitquery.io/docs/blockchain/Solana/Pumpfun/Pump-Fun-API/?utm_source=github&utm_campaign=awesome-memecoins&utm_medium=referral) |
 | **Bubblemaps** | Multichain | Insider Cluster Detection | 🟢 Live | [bubblemaps.io](https://bubblemaps.io) |
 

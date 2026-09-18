@@ -307,6 +307,8 @@ The decentralized exchanges where most memecoin volume actually happens.
 ### Documentation & Guides
 
 - **Pump.fun Token Lifecycle** — Understanding bonding curves, migration to PumpSwap, and tracking new launches: [docs.bitquery.io/docs/examples/Solana/pump-fun-to-pump-swap](https://docs.bitquery.io/docs/examples/Solana/pump-fun-to-pump-swap/?utm_source=github&utm_campaign=awesome-memecoins&utm_medium=referral)
+- [HostDeFi](https://hostdefi.com) - Token-safety scanner and multi-chain DEX front-end: free A+–F risk grades on Solana and 7 EVM chains plus a keyless REST API.
+
 - **Memecoin Trading Mechanics** — How bonding curves, AMMs, and liquidity migrations work
 - **Sniping Strategies** — Pre-migration sniping on Pump.fun, LetsBonk, and Four.meme
 - **Smart Money Tracking Guides** — How to identify and follow profitable memecoin wallets

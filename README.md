@@ -278,6 +278,7 @@ For builders making memecoin tools, dashboards, bots, or analytics — RPCs, ind
 | **QuickNode** | Multichain | RPC, Streams, APIs | 🟢 Live | [quicknode.com](https://www.quicknode.com) |
 | **Triton One** | Solana | RPC, gRPC, Geyser | 🟢 Live | [triton.one](https://triton.one) |
 | **Jupiter API** | Solana | DEX Aggregator API | 🟢 Live | [jup.ag](https://jup.ag) |
+| **LIMITLESS API** | Solana | Launchpad token prices, trades and charts | 🟢 Live | [limitless.buzz/docs/api](https://limitless.buzz/docs/api) |
 | **Bitquery IDE** | Multichain | GraphQL Query Editor for On-chain Data | 🟢 Live | [ide.bitquery.io](https://ide.bitquery.io/?utm_source=github&utm_campaign=awesome-memecoins&utm_medium=referral) |
 | **Shyft** | Solana | RPC + APIs | 🟢 Live | [shyft.to](https://shyft.to) |
 | **Alchemy** | Multichain | RPC + APIs | 🟢 Live | [alchemy.com](https://www.alchemy.com) |
